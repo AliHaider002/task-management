@@ -1,10 +1,10 @@
 import React from 'react';
-import LoginScreen from '@/features/auth/screens/login';
+import SigninScreen from '@/features/auth/screens/signin-screen';
 
 const AdminLogin = () => {
   return (
     <div>
-      <LoginScreen />
+      <SigninScreen />
     </div>
   );
 };
